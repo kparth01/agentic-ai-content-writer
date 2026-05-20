@@ -9,7 +9,7 @@ load_dotenv()
 webSearch = WebsiteSearchTool()
 
 ollama_llm = LLM(
-    model="ollama/gemma4",                 # prefix MUST be "ollama/"
+    model="ollama/gemma4",                
     base_url="http://localhost:11434",
 )
 

@@ -67,13 +67,13 @@ python main.py
 ## Screenshots
 
 ### Agent 1 — Researcher
-![Agent 1](image.png)
+![Agent 1](Agent1.png)
 
 ### Agent 2 — Writer
-![Agent 2](image-1.png)
+![Agent 2](Agent2.png)
 
 ### Agent 3 — Reviewer
-![Agent 3](image-2.png)
+![Agent 3](Agent3.png)
 
 ### Final Output
-![Output](image-3.png)
+![Output](Result.png)

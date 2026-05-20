@@ -53,7 +53,7 @@ OPENAI_API_KEY=your-key-here
 
 **Run Gemma locally via Ollama** (for the Reviewer agent):
 ```bash
-ollama pull gemma3
+ollama pull gemma4
 ollama serve
 ```
 
